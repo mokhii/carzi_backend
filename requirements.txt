@@ -1,0 +1,25 @@
+# Django Core
+Django==5.2.8
+
+# Django REST Framework
+djangorestframework==3.15.2
+
+# JWT Authentication
+djangorestframework-simplejwt==5.3.1
+
+# CORS Headers
+django-cors-headers==4.4.0
+
+# API Documentation
+drf-spectacular==0.27.2
+
+# Brute-force Protection
+django-axes==6.2.0
+
+# Database (SQLite is included with Python, but for production you might need)
+# psycopg2-binary==2.9.9  # For PostgreSQL
+# mysqlclient==2.2.0  # For MySQL
+
+# Password Hashing (Argon2)
+argon2-cffi==23.1.0
+
