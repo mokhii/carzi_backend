@@ -26,7 +26,7 @@ urlpatterns = [
     # Admin
     path('admin/', admin.site.urls),
 
-    # اپ users (auth + profile)
+    # users app (auth + profile)
     path('api/', include('users.urls')),
 
     # OpenAPI / Swagger / ReDoc

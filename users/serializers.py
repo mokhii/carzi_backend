@@ -1,32 +1,3 @@
-# from rest_framework import serializers
-# from django.contrib.auth import get_user_model
-# from django.contrib.auth.password_validation import validate_password
-
-
-# User = get_user_model()
-
-
-# class RegisterSerializer(serializers.ModelSerializer):
-#     password = serializers.CharField(write_only=True)
-
-#     class Meta:
-#         model = User
-#         fields = ('email','password','full_name')
-
-#     def validate_password(self, value):
-#         validate_password(value, self.context['request'].user if 'request' in self.context else None)
-#         return value
-
-#     def create(self, validated_data):
-#         user = User.objects.create_user(
-#         email=validated_data['email'],
-#         password=validated_data['password'],
-#         full_name=validated_data.get('full_name','')
-#         )
-#         user.is_active = False
-#         user.save()
-#         return user
-    
 from django.contrib.auth import get_user_model, authenticate
 from rest_framework import serializers
 from rest_framework_simplejwt.tokens import RefreshToken
